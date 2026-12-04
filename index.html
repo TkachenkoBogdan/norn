@@ -76,11 +76,14 @@
     padding: 5px 14px; border-radius: 999px; cursor: pointer; transition: background .2s, color .2s; }
   .shell button[aria-checked="true"] { color: #fff; background: rgba(226,80,146,.28);
     box-shadow: 0 0 12px rgba(226,80,146,.35); }
-  /* Her words while she follows: the app's smoked-glass pane, bone ink, a clay accent. */
-  .says { position: fixed; left: 0; top: 0; z-index: 49; width: 220px; padding: 13px 16px; border-radius: 14px;
-    font-size: 13px; line-height: 1.45; color: #E8E0D0; background: rgba(16,13,12,.86);
+  /* Her words while she follows: the app's Onyx pane — her shell lit at the crown, the magenta pool at
+     its foot, a magenta hairline, her aura under it — bone ink, a clay overline. */
+  .says { position: fixed; left: 0; top: 0; z-index: 49; width: 236px; padding: 18px 22px 16px; border-radius: 14px;
+    font-size: 12.5px; line-height: 18px; color: #E8E0D0;
+    background: radial-gradient(90% 60% at 50% 110%, rgba(236,72,150,.16), rgba(236,72,150,0) 70%),
+      linear-gradient(180deg, rgba(255,255,255,.09), rgba(255,255,255,0) 50%), rgba(20,20,24,.92);
     -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); pointer-events: none;
-    box-shadow: inset 0 1px 0 rgba(240,230,216,.12), inset 0 0 0 1px rgba(240,230,216,.12), 0 12px 32px rgba(0,0,0,.6);
+    box-shadow: inset 0 1px 0 rgba(240,230,216,.16), inset 0 0 0 1px rgba(226,80,146,.3), 0 0 18px rgba(168,22,88,.26), 0 12px 32px rgba(0,0,0,.6);
     opacity: 0; transform-origin: 50% 0; transition: opacity .25s ease, scale .45s cubic-bezier(.25,.9,.25,1), translate .45s cubic-bezier(.25,.9,.25,1);
     scale: .86; translate: 0 -8px; }
   .thread { position: fixed; z-index: 49; height: 1.5px; transform-origin: 0 50%; pointer-events: none; border-radius: 1px;
@@ -88,7 +91,7 @@
     box-shadow: 0 0 6px rgba(217,119,87,.8); opacity: 0; transition: opacity .3s ease; }
   .thread.on { opacity: 1; }
   .says.on { opacity: 1; scale: 1; translate: 0 0; }
-  .says b { color: #D97757; font-weight: 600; display: block; margin-bottom: 2px; }
+  .says b { color: #F2A587; font-weight: 600; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; display: block; margin-bottom: 6px; }
   .twins figcaption { color: var(--ink-3); font-size: 12.5px; }
   .norn .pair figure { margin: 0; max-width: 340px; }
   .norn .pair img { width: 100%; height: auto; display: block; }
